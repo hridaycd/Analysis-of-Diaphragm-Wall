@@ -58,5 +58,7 @@ The analysis generates:
 
 ## Author
 
-M.Tech Project - Deep Excavation Analysis
+Hriday Demashetti , B.E Final Year Civil Engineering Student
+AITM, Belgaum
+
 
